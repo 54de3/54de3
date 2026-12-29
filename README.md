@@ -1,10 +1,6 @@
-\<!-- ANIMATED HEADER -->
-
-\<div align="center">
+&#x20;\<div align="center">
 
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C7FF&height=200&section=header&text=OLIF%20TERECHA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:00C7FF\&height=200\&section=header\&text=OLIF%20TERECHA\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER\&descAlignY=60\&descSize=16)" />
-
-# Hi 👋, I'm Olif Terecha
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=650\&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications)" />
 
@@ -19,11 +15,12 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Student at Ambo University, Woliso Campus.
-- 💻 Interested in Frontend and Full-Stack Development.
-- 🌱 Currently learning React.js and JavaScript.
+- 💻 Interested in Frontend and Full-Stack Web Development.
+- 🌱 Currently improving my skills in React.js and JavaScript.
 - 🚀 Building responsive and user-friendly web applications.
 - 🎯 Working toward becoming a professional Full-Stack Developer.
 - 💡 Passionate about technology, creativity, and problem-solving.
+- 🤝 Always interested in learning, collaboration, and new opportunities.
 
 ---
 
@@ -31,43 +28,46 @@
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-\</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
 
 ### ⚛️ Frameworks & Libraries
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,vite](https://skillicons.dev/icons?i=react,vite)" />
-\</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=react,vite](https://skillicons.dev/icons?i=react,vite)" /> \</p>
 
 ### 🔧 Tools & Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" />
-\</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" /> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌐 Olif Portfolio Website
+### 🌐 1. Olif Portfolio Website
 
-Personal portfolio showcasing my development skills, projects, and experience.
+A personal portfolio website showcasing my development skills, projects, and experience.
 
-🔗 [Visit My Portfolio](https://olif-portfolio.vercel.app/)
+- Built to present my development journey.
+- Responsive and user-friendly interface.
 
-### 🎬 Netflix Clone
+🔗 **Live Demo:** [Visit My Portfolio](https://olif-portfolio.vercel.app/)
+
+🔗 **GitHub:** [Explore My Repositories](https://github.com/54de3)
+
+### 🎬 2. Netflix Clone
 
 A frontend project inspired by the Netflix user interface.
 
-🔗 [View Netflix Clone](https://54de3.github.io/Netflix-clone-2026/)
+- Modern web interface.
+- Frontend development practice.
+- Focus on user interface design.
 
-### 📂 More Projects
+🔗 **Live Demo:** [View Netflix Clone](https://54de3.github.io/Netflix-clone-2026/)
 
-Explore my repositories and development journey.
+### 📂 3. More Projects
 
-🔗 [Explore All Repositories](https://github.com/54de3?tab=repositories)
+Explore my other repositories to discover my programming practice and development projects.
+
+🔗 [Explore All My Projects](https://github.com/54de3?tab=repositories)
 
 ---
 
@@ -85,17 +85,43 @@ Explore my repositories and development journey.
 
 ---
 
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=54de3&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=54de3\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+
+\</div>
+
+---
+
 ## 🤝 Connect With Me
 
 \<div align="center">
 
-\<a href="[https://olif-portfolio.vercel.app/](https://olif-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-00C7FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-00C7FF?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=00C7FF&center=true&vCenter=true&width=450&lines=CONTACT+ME+%F0%9F%93%AC;LET](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=2500\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=450\&lines=CONTACT+ME+%F0%9F%93%AC;LET)'S+CONNECT+%F0%9F%A4%9D;GET+IN+TOUCH+%F0%9F%91%8B" />
 
-\<a href="[https://github.com/54de3](https://github.com/54de3)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\<p align="center">
 
-\<a href="[https://www.instagram.com/oliftarecha](https://www.instagram.com/oliftarecha)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+\<a href="[https://olif-portfolio.vercel.app/](https://olif-portfolio.vercel.app/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+\</a>
 
-\<a href="[https://t.me/OliT54](https://t.me/OliT54)"> \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
+\<a href="[https://github.com/54de3](https://github.com/54de3)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.instagram.com/oliftarecha](https://www.instagram.com/oliftarecha)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+
+\<a href="[https://t.me/OliT54](https://t.me/OliT54)">
+\<img src="[https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />
+\</a>
+
+\</p>
+
+💬 Feel free to connect with me. I'm always interested in technology, learning, and building useful projects.
 
 \</div>
 
