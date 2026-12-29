@@ -1,14 +1,17 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C7FF&height=200&section=header&text=OLIF%20TERECHA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:00C7FF\&height=200\&section=header\&text=OLIF%20TERECHA\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER\&descAlignY=60\&descSize=16)" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=650\&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C7FF&height=200&section=header&text=OLIF%20TERECHA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descAlignY=60&descSize=16" />
 
-### 💻 Passionate about building modern web applications
+<br/>
 
-📍 Woliso, Ethiopia | 🎓 Computer Science Student
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications" />
 
-\</div>
+<h3>💻 Passionate about building modern web applications</h3>
+
+<p>📍 Woliso, Ethiopia | 🎓 Computer Science Student</p>
+
+</div>
 
 ---
 
@@ -20,7 +23,7 @@
 - 🚀 Building responsive and user-friendly web applications.
 - 🎯 Working toward becoming a professional Full-Stack Developer.
 - 💡 Passionate about technology, creativity, and problem-solving.
-- 🤝 Always interested in learning, collaboration, and new opportunities.
+- 🤝 Interested in collaboration and learning new technologies.
 
 ---
 
@@ -28,15 +31,21 @@
 
 ### 💻 Programming Languages
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML CSS JavaScript" />
+</p>
 
 ### ⚛️ Frameworks & Libraries
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=react,vite](https://skillicons.dev/icons?i=react,vite)" /> \</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" />
+</p>
 
 ### 🔧 Tools & Technologies
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" /> \</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Git GitHub VS Code npm" />
+</p>
 
 ---
 
@@ -46,93 +55,98 @@
 
 A personal portfolio website showcasing my development skills, projects, and experience.
 
-- Built to present my development journey.
-- Responsive and user-friendly interface.
+- Responsive personal portfolio.
+- Showcases my development journey.
+- Built to present my projects and skills.
 
 🔗 **Live Demo:** [Visit My Portfolio](https://olif-portfolio.vercel.app/)
 
-🔗 **GitHub:** [Explore My Repositories](https://github.com/54de3)
+🔗 **GitHub:** [My GitHub Profile](https://github.com/54de3)
 
 ### 🎬 2. Netflix Clone
 
 A frontend project inspired by the Netflix user interface.
 
-- Modern web interface.
+- Modern interface design.
 - Frontend development practice.
-- Focus on user interface design.
+- Focus on user-friendly design.
 
 🔗 **Live Demo:** [View Netflix Clone](https://54de3.github.io/Netflix-clone-2026/)
 
 ### 📂 3. More Projects
 
-Explore my other repositories to discover my programming practice and development projects.
+Explore my repositories to see more of my programming practice and development projects.
 
-🔗 [Explore All My Projects](https://github.com/54de3?tab=repositories)
+🔗 [Explore All My Repositories](https://github.com/54de3?tab=repositories)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=54de3&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=54de3\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=54de3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=54de3&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=54de3\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=54de3&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=54de3&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=54de3\&theme=tokyo-night\&hide_border=true)" />
+<br/><br/>
 
-\</div>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=54de3&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=54de3&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=54de3\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+<img src="https://github-profile-trophy.vercel.app/?username=54de3&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=00C7FF&center=true&vCenter=true&width=450&lines=CONTACT+ME+%F0%9F%93%AC;LET](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=2500\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=450\&lines=CONTACT+ME+%F0%9F%93%AC;LET)'S+CONNECT+%F0%9F%A4%9D;GET+IN+TOUCH+%F0%9F%91%8B" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=00C7FF&center=true&vCenter=true&width=450&lines=CONTACT+ME;LET'S+CONNECT;GET+IN+TOUCH" alt="Contact Animation" />
 
-\<p align="center">
+<br/>
 
-\<a href="[https://olif-portfolio.vercel.app/](https://olif-portfolio.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+<a href="https://olif-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
 
-\<a href="[https://github.com/54de3](https://github.com/54de3)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/54de3">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-\<a href="[https://www.instagram.com/oliftarecha](https://www.instagram.com/oliftarecha)">
-\<img src="[https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-\</a>
+<a href="https://www.instagram.com/oliftarecha">
+<img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
 
-\<a href="[https://t.me/OliT54](https://t.me/OliT54)">
-\<img src="[https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />
-\</a>
+<a href="https://t.me/OliT54">
+<img src="https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
 
-\</p>
+<br/><br/>
 
 💬 Feel free to connect with me. I'm always interested in technology, learning, and building useful projects.
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 "Building Today, Improving Tomorrow."
 
 **Thanks for visiting my GitHub profile!** ⭐
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C7FF,100:203A43&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C7FF,100:203A43\&height=100\&section=footer)" />
+<br/>
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C7FF,100:203A43&height=100&section=footer" />
+
+</div>
