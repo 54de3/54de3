@@ -1,20 +1,25 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C7FF&height=200&section=header&text=OLIF%20TERECHA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C7FF&height=220&section=header&text=DEBELE%20TERECHA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descAlignY=60&descSize=18" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00C7FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React+Developer;Computer+Science+Student;Building+Modern+Web+Applications" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1200&color=00C7FF&center=true&vCenter=true&width=750&lines=Hi%2C+My+Name+Is+Debele+Terecha;I+Am+A+Computer+Science+Student;Full-Stack+Developer" alt="Introduction Animation" />
 
-<h3>💻 Passionate about building modern web applications</h3>
+<br/>
 
-<p>📍 Woliso, Ethiopia | 🎓 Computer Science Student</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Science+Student;Building+Modern+Web+Applications;Frontend+Developer;React+Developer" alt="Developer Animation" />
+
+<br/>
+
+<h3>🎓 Computer Science Student at Ambo University, Woliso Campus</h3>
+
+<h3>💻 Passionate about building modern web applications.</h3>
 
 </div>
 
 ---
-
 ## 👨‍💻 About Me
 
 - 🎓 I am Computer Science Student at Ambo University, Woliso Campus.
@@ -26,7 +31,6 @@
 - 🤝 Interested in collaboration and learning new technologies.
 
 ---
-
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
@@ -79,17 +83,6 @@ Explore my repositories to see more of my programming practice and development p
 
 🔗 [Explore All My Repositories](https://github.com/54de3?tab=repositories)
 
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=54de3&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
@@ -97,27 +90,27 @@ Explore my repositories to see more of my programming practice and development p
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=1000&color=00C7FF&center=true&vCenter=true&width=450&lines=CONTACT+ME;LET'S+CONNECT;GET+IN+TOUCH" alt="Contact Animation" />
 
-<br/>
+<br/><br/>
 
 <a href="https://olif-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white" alt="" />
+<img src="https://skillicons.dev/icons?i=vercel" width="50" height="50" alt="Portfolio" />
 </a>
-
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/54de3">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="" />
+<img src="https://skillicons.dev/icons?i=github" width="50" height="50" alt="GitHub" />
 </a>
-
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/oliftarecha">
-<img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="" />
+<img src="https://skillicons.dev/icons?i=instagram" width="50" height="50" alt="Instagram" />
 </a>
-
+&nbsp;&nbsp;&nbsp;
 <a href="https://t.me/OliT54">
-<img src="https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="" />
+<img src="https://skillicons.dev/icons?i=telegram" width="50" height="50" alt="Telegram" />
 </a>
 
 <br/><br/>
 
-💬 Feel free to connect with me. I'm always interested in technology, learning, and building useful projects.
+💬 Let's connect and build something amazing!
 
 </div>
 
