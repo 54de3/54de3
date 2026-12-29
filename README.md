@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student at Ambo University, Woliso Campus.
+- 🎓 I am Computer Science Student at Ambo University, Woliso Campus.
 - 💻 Interested in Frontend and Full-Stack Web Development.
 - 🌱 Currently improving my skills in React.js and JavaScript.
 - 🚀 Building responsive and user-friendly web applications.
@@ -81,22 +81,6 @@ Explore my repositories to see more of my programming practice and development p
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=54de3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=54de3&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=54de3&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-
-</div>
-
----
-
 ## 🏆 GitHub Achievements
 
 <div align="center">
@@ -116,19 +100,19 @@ Explore my repositories to see more of my programming practice and development p
 <br/>
 
 <a href="https://olif-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00C7FF?style=for-the-badge&logo=vercel&logoColor=white" alt="" />
 </a>
 
 <a href="https://github.com/54de3">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="" />
 </a>
 
 <a href="https://www.instagram.com/oliftarecha">
-<img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+<img src="https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="" />
 </a>
 
 <a href="https://t.me/OliT54">
-<img src="https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+<img src="https://img.shields.io/badge/Telegram-Message_Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="" />
 </a>
 
 <br/><br/>
